@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I am a Luxembourgish geophysicist who studied mathematics, physics and later geophysics at Strasbourg University, where I also obtained my doctorate and habilitation. After my PhD, I was a postdoctoral scholar at Oxford University, before accepting a permanent post at Ecole et Observatoire des Sciences de la Terre in Strasbourg. Later, I moved to the Department of Earth Sciences at Utrecht University, where I stayed until now.
+I am a Luxembourgish geophysicist, studied mathematics, physics and later geophysics at Strasbourg University, where I also obtained my doctorate and habilitation. After my PhD, I was a postdoctoral scholar at Oxford University, before accepting a permanent post at Ecole et Observatoire des Sciences de la Terre in Strasbourg. Later, I moved to the Department of Earth Sciences at Utrecht University, where I stayed until now.
 
 ### Some highlights of my work
 For about a century now, seismology has been a unique source of information on the (an)elastic and density structure of the Earth’s interior. A considerable difficulty is to relate the seismologically inferred structure to dynamic processes taking place within the Earth. During the last 30 years, in parallel with my continuing work on refining and quantifying Earth’s structure, I have made a dedicated effort to constrain the dynamics of the Earth’s mantle and developed an integrated programme in seismology, mineral physics and later, in collaborative work, convection modelling. 

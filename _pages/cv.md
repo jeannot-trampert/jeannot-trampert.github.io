@@ -52,5 +52,5 @@ Service past and present
 * 2004 - 2009: Editor, Geophysical Journal International
 * 1998 - 2011: Chairman/Member Proposal Committee, NWO, The Netherlands
 * 1996 - 2024: NARS project manager, Department of Earth Sciences, Utrecht University
-* 1993 - 1994: GEOSCOPE, Strasbourg site manager
+* 1993 - 1994: GEOSCOPE, Strasbourg hub manager
 
